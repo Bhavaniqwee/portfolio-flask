@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Hi, I'm Bhavani Mekala</h1>
+            <p class="about-text">A passionate developer specialized in web and software development. I love turning ideas into real projects.</p>
+        </header>
+
+        <section id="about-me">
+            <h2>About Me</h2>
+            <p class="about-text">
+                I'm a dedicated software developer with a strong background in Python Full Stack Development. I enjoy learning new technologies and creating user-friendly, efficient applications.
+            </p>
+            <ul class="about-list">
+                <li><strong>Education:</strong> Bachelor of Technology in Computer Science</li>
+                <li><strong>Skills:</strong> Python, Django, HTML, CSS, JavaScript, Mysql,ReactJS</li>
+                <li><strong>Location:</strong> Mahabubabad, India</li>
+            </ul>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Me</h2>
+
+            {% with messages = get_flashed_messages() %}
+            {% if messages %}
+                <ul class="messages">
+                {% for message in messages %}
+                    <li>{{ message }}</li>
+                {% endfor %}
+                </ul>
+            {% endif %}
+            {% endwith %}
+
+            <form action="{{ url_for('contact') }}" method="POST">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" placeholder="Your full name" required />
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" placeholder="you@example.com" required />
+
+                <label for="subject">Subject:</label>
+                <input type="text" id="subject" name="subject" placeholder="Subject of your message" />
+
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+
+                <input type="submit" value="Send Message" />
+            </form>
+        </section>
+    </div>
+</body>
+</html>

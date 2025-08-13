@@ -1,0 +1,101 @@
+/* Body background - soft gradient */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(120deg, #f6d365, #fda085);
+    color: #333;
+    min-height: 100vh;
+}
+
+/* Container */
+.container {
+    max-width: 900px;
+    margin: 40px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Headers */
+h1, h2 {
+    color: #222;
+    font-weight: bold;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 2.5em;
+}
+
+h2 {
+    border-bottom: 3px solid #fda085;
+    padding-bottom: 5px;
+    margin-top: 30px;
+}
+
+/* About text */
+.about-text {
+    font-size: 1.1em;
+    line-height: 1.6em;
+    margin-top: 10px;
+    color: #555;
+}
+
+.about-list {
+    margin-top: 10px;
+    padding-left: 20px;
+    color: #555;
+}
+
+/* Contact form */
+form label {
+    display: block;
+    margin-top: 15px;
+    font-weight: 600;
+    color: #333;
+}
+
+form input[type="text"],
+form input[type="email"],
+form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 6px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 1em;
+}
+
+form textarea {
+    resize: vertical;
+}
+
+form input[type="submit"] {
+    background: #f6d365;
+    color: #222;
+    padding: 14px 28px;
+    border: none;
+    border-radius: 30px;
+    font-size: 1.1em;
+    margin-top: 20px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+form input[type="submit"]:hover {
+    background: #fda085;
+}
+
+/* Messages */
+.messages {
+    background: #28a745a8;
+    color: white;
+    padding: 10px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    font-weight: 600;
+    list-style: none;
+}
